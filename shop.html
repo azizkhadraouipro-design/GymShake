@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Boutique — GymShake</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html">
+          <span class="logo" aria-hidden="true"></span>
+          <div><strong>GymShake</strong><small>Performance you can feel</small></div>
+        </a>
+
+        <nav class="navlinks">
+          <a href="shop.html">Boutique</a>
+          <a href="index.html#story">Marque</a>
+          <a href="index.html#help">Aide</a>
+        </nav>
+
+        <div class="navright">
+          <div class="search" role="search">
+            <span style="color:var(--muted);font-size:13px">⌕</span>
+            <input id="fQuery" aria-label="Rechercher" placeholder="Rechercher (legging, hoodie…)" />
+          </div>
+          <button class="pill badge" data-open-cart type="button">
+            <span class="dot" aria-hidden="true"></span>
+            Panier <span data-cart-count style="font-family:var(--mono);opacity:.65">0</span>
+          </button>
+          <a class="btn secondary" href="index.html">Accueil</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="card panel">
+        <div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;">
+          <div>
+            <h1 class="h2" style="margin:0">Boutique</h1>
+            <div class="muted">Filtre, trie, quick add — UX conversion.</div>
+          </div>
+          <div class="pill"><span data-count>0 produits</span></div>
+        </div>
+
+        <div class="hr"></div>
+
+        <div class="row" style="gap:10px">
+          <select class="select" id="fGender" aria-label="Genre"></select>
+          <select class="select" id="fType" aria-label="Type"></select>
+          <select class="select" id="fUsage" aria-label="Usage"></select>
+          <select class="select" id="fTag" aria-label="Tag"></select>
+
+          <select class="select" id="fSort" aria-label="Trier">
+            <option value="best">Trier : Best</option>
+            <option value="new">Trier : New</option>
+            <option value="price_asc">Prix croissant</option>
+            <option value="price_desc">Prix décroissant</option>
+          </select>
+
+          <a class="btn" href="#grid">Voir la grille</a>
+        </div>
+
+        <div class="notice" style="margin-top:14px">
+          <b>Objectif mobile :</b> décision rapide (tri + filtres simples) + “quick add” pour réduire les frictions.
+        </div>
+      </div>
+
+      <div style="height:18px"></div>
+
+      <div class="grid" id="grid" data-shop-grid></div>
+    </div>
+  </main>
+
+  <!-- Drawer panier -->
+  <div class="drawer" id="drawer">
+    <div class="drawerBack" id="drawerBack"></div>
+    <div class="drawerPanel">
+      <div class="drawerHead">
+        <h3>Votre panier</h3>
+        <button class="iconBtn" id="closeCart" type="button">✕</button>
+      </div>
+      <div style="height:10px"></div>
+      <div data-cart-items></div>
+      <div class="checkoutBox">
+        <div data-cart-totals></div>
+        <div style="height:12px"></div>
+        <button class="btn" style="width:100%" data-checkout type="button">Aller au checkout</button>
+
+        <div class="step" id="checkoutStep">
+          <h4>Checkout (simulation)</h4>
+          <label>Nom</label><input placeholder="Votre nom" />
+          <label>Email</label><input placeholder="email@mail.com" />
+          <label>Adresse</label><input placeholder="Adresse de livraison" />
+          <div class="hr"></div>
+          <div class="radioRow">
+            <label class="radio"><input type="radio" name="pay" checked> Carte</label>
+            <label class="radio"><input type="radio" name="pay"> PayPal</label>
+            <label class="radio"><input type="radio" name="pay"> Apple/Google Pay</label>
+          </div>
+          <div style="height:12px"></div>
+          <button class="btn" id="confirmOrder" type="button" style="width:100%">Confirmer (simulation)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

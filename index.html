@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GymShake — Performance you can feel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html">
+          <span class="logo" aria-hidden="true"></span>
+          <div>
+            <strong>GymShake</strong>
+            <small>Performance you can feel</small>
+          </div>
+        </a>
+
+        <nav class="navlinks" aria-label="Navigation principale">
+          <a href="shop.html">Boutique</a>
+          <a href="shop.html#collections">Collections</a>
+          <a href="#story">Marque</a>
+          <a href="#help">Aide</a>
+        </nav>
+
+        <div class="navright">
+          <div class="search" role="search">
+            <span style="color:var(--muted);font-size:13px">⌕</span>
+            <input aria-label="Rechercher" placeholder="Rechercher un produit…" onfocus="location.href='shop.html'" />
+          </div>
+          <button class="pill badge" data-open-cart type="button" aria-label="Ouvrir le panier">
+            <span class="dot" aria-hidden="true"></span>
+            Panier <span data-cart-count style="font-family:var(--mono);opacity:.65">0</span>
+          </button>
+          <a class="btn" href="shop.html">Shop now</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="heroGrid card">
+          <div class="heroLeft">
+            <div class="kicker">
+              <span>NEW DROP</span>
+              <span>Squat-proof</span>
+              <span>Respirant</span>
+            </div>
+
+            <h1>Des vêtements de sport<br/>pensés pour performer.</h1>
+            <p>
+              GymShake propose un équipement premium inspiré des standards fitness modernes :
+              coupe athlétique, tissus techniques, et une UX e-commerce rapide (mobile-first).
+            </p>
+
+            <div class="heroActions">
+              <a class="btn" href="shop.html">Découvrir la boutique</a>
+              <a class="btn secondary" href="shop.html">Voir les best-sellers</a>
+              <button class="btn ghost" type="button" data-open-cart>Ouvrir le panier</button>
+            </div>
+
+            <div class="trustRow">
+              <span><b>Livraison offerte</b> dès 75€</span>
+              <span><b>Retours</b> 30 jours</span>
+              <span><b>Paiement</b> sécurisé</span>
+              <span><b>Avis</b> vérifiés</span>
+            </div>
+          </div>
+
+          <aside class="heroRight">
+            <div class="stat">
+              <div class="big">+12</div>
+              <div class="sub">Produits prêts à vendre (catalogue démo) · filtres + quick add.</div>
+            </div>
+            <div class="stat">
+              <div class="big">Checkout</div>
+              <div class="sub">Tunnel simulé : livraison → paiement → confirmation.</div>
+            </div>
+            <div class="stat">
+              <div class="big">UX mobile</div>
+              <div class="sub">Header sticky, panier drawer, réassurance, friction minimisée.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;">
+          <div>
+            <h2 class="h2" style="margin:0">Best-sellers</h2>
+            <div class="muted">Les produits qui convertissent le mieux (démo).</div>
+          </div>
+          <a class="btn secondary" href="shop.html">Tout voir</a>
+        </div>
+        <div style="height:14px"></div>
+        <div class="grid" data-home-grid></div>
+      </div>
+    </section>
+
+    <section class="section" id="story">
+      <div class="container">
+        <div class="split">
+          <div class="card panel">
+            <h2 class="h2">La promesse GymShake</h2>
+            <p class="muted">
+              Du textile technique qui se ressent à l’entraînement : tissu respirant,
+              maintien intelligent, finitions durables. Une esthétique minimaliste “performance”.
+            </p>
+            <div class="hr"></div>
+            <div class="row">
+              <span class="tag">Squat-proof</span>
+              <span class="tag">Séchage rapide</span>
+              <span class="tag">Seamless comfort</span>
+              <span class="tag">Durable stitching</span>
+            </div>
+          </div>
+
+          <div class="card panel">
+            <h2 class="h2">UGC & preuve sociale</h2>
+            <p class="muted">
+              Les meilleurs sites sport mettent l’accent sur : avis, photos clients, et “complete the look”.
+              Ici, c’est intégré sur les fiches produit.
+            </p>
+            <div class="notice" style="margin-top:14px">
+              <b>Astuce projet :</b> ajoute 3 avis par produit + un guide des tailles,
+              c’est un boost conversion immédiat.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="help">
+      <div class="container">
+        <div class="card panel">
+          <h2 class="h2">FAQ rapide</h2>
+          <div class="muted">
+            <p><b>Livraison :</b> 48–72h (démo). Offerte dès 75€.</p>
+            <p><b>Retours :</b> 30 jours, remboursement après réception.</p>
+            <p><b>Tailles :</b> guide sur chaque produit + recommandations de fit.</p>
+            <p><b>Paiements :</b> CB, PayPal, Apple Pay / Google Pay (simulation).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div>
+            <div class="brand" style="margin-bottom:10px">
+              <span class="logo" aria-hidden="true"></span>
+              <div><strong>GymShake</strong><small>Performance you can feel</small></div>
+            </div>
+            <div class="muted">Site démo e-commerce (projet). UX conversion inspirée sport premium.</div>
+          </div>
+          <div>
+            <h4>Shop</h4>
+            <a href="shop.html">Boutique</a>
+            <a href="shop.html">Nouveautés</a>
+            <a href="shop.html">Best-sellers</a>
+          </div>
+          <div>
+            <h4>Support</h4>
+            <a href="#help">FAQ</a>
+            <a href="#help">Livraison</a>
+            <a href="#help">Retours</a>
+          </div>
+          <div>
+            <h4>Légal</h4>
+            <a href="#">CGV (démo)</a>
+            <a href="#">Confidentialité (démo)</a>
+            <a href="#">RGPD (démo)</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Drawer panier -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawerBack" id="drawerBack"></div>
+    <div class="drawerPanel" role="dialog" aria-label="Panier">
+      <div class="drawerHead">
+        <h3>Votre panier</h3>
+        <button class="iconBtn" id="closeCart" type="button" aria-label="Fermer">✕</button>
+      </div>
+
+      <div style="height:10px"></div>
+      <div data-cart-items></div>
+
+      <div class="checkoutBox">
+        <div data-cart-totals></div>
+        <div style="height:12px"></div>
+        <button class="btn" style="width:100%" data-checkout type="button">Aller au checkout</button>
+
+        <div class="step" id="checkoutStep">
+          <h4>Checkout (simulation)</h4>
+          <div class="muted">Étapes rapides : livraison → paiement → confirmation.</div>
+
+          <label>Nom</label>
+          <input placeholder="Jonathan" />
+          <label>Email</label>
+          <input placeholder="jonathan@mail.com" />
+          <label>Adresse</label>
+          <input placeholder="10 rue du Fitness, 67000 Strasbourg" />
+
+          <div class="hr"></div>
+          <div class="radioRow">
+            <label class="radio"><input type="radio" name="pay" checked> Carte</label>
+            <label class="radio"><input type="radio" name="pay"> PayPal</label>
+            <label class="radio"><input type="radio" name="pay"> Apple/Google Pay</label>
+          </div>
+
+          <div style="height:12px"></div>
+          <button class="btn" id="confirmOrder" type="button" style="width:100%">Confirmer (simulation)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Produit — GymShake</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html">
+          <span class="logo" aria-hidden="true"></span>
+          <div><strong>GymShake</strong><small>Performance you can feel</small></div>
+        </a>
+
+        <nav class="navlinks">
+          <a href="shop.html">Boutique</a>
+          <a href="index.html#help">Aide</a>
+        </nav>
+
+        <div class="navright">
+          <button class="pill badge" data-open-cart type="button">
+            <span class="dot" aria-hidden="true"></span>
+            Panier <span data-cart-count style="font-family:var(--mono);opacity:.65">0</span>
+          </button>
+          <a class="btn secondary" href="shop.html">Retour boutique</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="split" data-product>
+        <div class="card panel">
+          <div class="prodImg" style="aspect-ratio: 16/13; border-radius:24px;"></div>
+          <div class="notice" style="margin-top:14px">
+            <b>UX:</b> sur un vrai site, ici tu mets 6–8 photos + vidéo courte + UGC.
+          </div>
+        </div>
+
+        <div class="card panel">
+          <div class="row" style="justify-content:space-between;">
+            <div>
+              <h1 class="h2" style="margin:0" data-p-name>Nom Produit</h1>
+              <div class="muted" data-p-type>Type · Usage</div>
+            </div>
+            <div class="prodPrice" style="font-size:18px" data-p-price>0€</div>
+          </div>
+
+          <p class="muted" style="margin-top:12px" data-p-desc></p>
+
+          <div class="hr"></div>
+
+          <div class="row">
+            <select class="select" id="pColor" aria-label="Couleur"></select>
+            <select class="select" id="pSize" aria-label="Taille"></select>
+            <button class="btn ghost" type="button" onclick="alert('Guide des tailles (démo) : prends ta taille habituelle. Si entre deux tailles, prends la plus grande.')">Guide des tailles</button>
+          </div>
+
+          <div style="height:10px"></div>
+
+          <div class="row">
+            <div class="qty">
+              <button type="button" id="pMinus">−</button>
+              <input id="pQty" value="1" readonly />
+              <button type="button" id="pPlus">+</button>
+            </div>
+
+            <button class="btn" data-add type="button" style="flex:1">Ajouter au panier</button>
+            <button class="btn secondary" data-buy type="button" style="flex:1">Acheter maintenant</button>
+          </div>
+
+          <div class="hr"></div>
+
+          <div class="muted" style="margin-bottom:10px">Points forts</div>
+          <div class="row" data-p-bullets></div>
+
+          <div class="hr"></div>
+
+          <div class="notice">
+            Livraison offerte dès <b>75€</b> · Retours <b>30 jours</b> · Paiement <b>sécurisé</b>.
+          </div>
+        </div>
+      </div>
+
+      <div style="height:26px"></div>
+
+      <div class="card panel">
+        <div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;">
+          <div>
+            <h2 class="h2" style="margin:0">Complète le look</h2>
+            <div class="muted">Recommandations pertinentes (démo).</div>
+          </div>
+          <a class="btn secondary" href="shop.html">Voir tout</a>
+        </div>
+        <div style="height:14px"></div>
+        <div class="grid" data-reco></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Drawer panier -->
+  <div class="drawer" id="drawer">
+    <div class="drawerBack" id="drawerBack"></div>
+    <div class="drawerPanel">
+      <div class="drawerHead">
+        <h3>Votre panier</h3>
+        <button class="iconBtn" id="closeCart" type="button">✕</button>
+      </div>
+      <div style="height:10px"></div>
+      <div data-cart-items></div>
+      <div class="checkoutBox">
+        <div data-cart-totals></div>
+        <div style="height:12px"></div>
+        <button class="btn" style="width:100%" data-checkout type="button">Aller au checkout</button>
+
+        <div class="step" id="checkoutStep">
+          <h4>Checkout (simulation)</h4>
+          <label>Nom</label><input placeholder="Votre nom" />
+          <label>Email</label><input placeholder="email@mail.com" />
+          <label>Adresse</label><input placeholder="Adresse de livraison" />
+          <div class="hr"></div>
+          <div class="radioRow">
+            <label class="radio"><input type="radio" name="pay" checked> Carte</label>
+            <label class="radio"><input type="radio" name="pay"> PayPal</label>
+            <label class="radio"><input type="radio" name="pay"> Apple/Google Pay</label>
+          </div>
+          <div style="height:12px"></div>
+          <button class="btn" id="confirmOrder" type="button" style="width:100%">Confirmer (simulation)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
